@@ -1,0 +1,2 @@
+train_rate,mean_pred_train_before,shift_logodds,test_rate,OE_before,OE_after,AUROC_unchanged,brier_before,brier_after,OE_after_lo,OE_after_hi
+0.0237,0.0178,0.295,0.0231,1.35,1.01,0.732,0.02221,0.02212,0.83,1.2

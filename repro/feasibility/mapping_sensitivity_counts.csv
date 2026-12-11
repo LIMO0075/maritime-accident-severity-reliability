@@ -1,0 +1,7 @@
+mapping,period,n,severe,n_fishing,n_cargo,n_passenger,n_service,sev_fishing,sev_cargo,sev_passenger,sev_service
+original,full,6877,95,968,2759,1541,1609,59,16,11,9
+original,train <=2023,4099,58,678,1562,966,893,36,8,7,7
+original,test 2024+,2778,37,290,1197,575,716,23,8,4,2
+revised,full,7152,98,968,2773,1679,1732,59,16,13,10
+revised,train <=2023,4262,59,678,1572,1039,973,36,8,7,8
+revised,test 2024+,2890,39,290,1201,640,759,23,8,6,2

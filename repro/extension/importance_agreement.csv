@@ -1,0 +1,13 @@
+country,model,spearman_vs_LR,top3
+Canada,CatBoost,0.34,"log_len, log_gt, PropulsionTypeDisplayEng"
+Canada,EBM,0.59,"log_gt, log_len, VesselTypeDisplayEng"
+Canada,LR,0.91,"log_len, log_gt, RoutingDisplayEng"
+Canada,LR baseline,0.97,"log_len, HullMaterialDisplayEng, log_gt"
+Canada,LightGBM,0.38,"log_len, log_gt, HullMaterialDisplayEng"
+Canada,V2 baseline (LR),1.0,"log_len, HullMaterialDisplayEng, log_gt"
+UK,CatBoost,0.07,"lgt, age, Latitude"
+UK,EBM,0.61,"Ship_Craft_Type_L1, State_Reporting, lgt"
+UK,LR,0.86,"lgt, Vessel_Category_L1, Ship_Craft_Type_L1"
+UK,LR baseline,0.98,"llen, lgt, Ship_Craft_Type_L1"
+UK,LightGBM,0.27,"Ship_Craft_Type_L1, lgt, age"
+UK,V2 baseline (LR),1.0,"llen, lgt, Ship_Craft_Type_L1"

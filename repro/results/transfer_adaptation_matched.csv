@@ -1,0 +1,25 @@
+version,model,direction,repeats,n_test,n_severe,AUROC_external,AUROC_source_plus_20pct,AUROC_20pct_only,AUROC_local_full
+"T-S2 (primary) common label, same vessel groups, vessel + basic occurrence",LR,Canada -> UK,20,2778,37,0.661,0.75,0.775,0.808
+"T-S2 (primary) common label, same vessel groups, vessel + basic occurrence",LR,UK -> Canada,20,4786,88,0.65,0.618,0.636,0.687
+"T-S2 (primary) common label, same vessel groups, vessel + basic occurrence",GB,Canada -> UK,20,2778,37,0.707,0.708,0.688,0.769
+"T-S2 (primary) common label, same vessel groups, vessel + basic occurrence",GB,UK -> Canada,20,4786,88,0.605,0.637,0.622,0.663
+T-S2 without ship length (check),LR,Canada -> UK,20,2778,37,0.744,0.75,0.755,0.769
+T-S2 without ship length (check),LR,UK -> Canada,20,4786,88,0.654,0.621,0.634,0.683
+T-S2 without ship length (check),GB,Canada -> UK,20,2778,37,0.695,0.696,0.668,0.736
+T-S2 without ship length (check),GB,UK -> Canada,20,4786,88,0.638,0.634,0.615,0.655
+"B0 own labels, 10 shared variables",LR,Canada -> UK,20,3069,44,0.654,0.746,0.721,0.804
+"B0 own labels, 10 shared variables",LR,UK -> Canada,20,4882,113,0.577,0.67,0.682,0.715
+"B0 own labels, 10 shared variables",GB,Canada -> UK,20,3069,44,0.674,0.744,0.666,0.776
+"B0 own labels, 10 shared variables",GB,UK -> Canada,20,4882,113,0.616,0.68,0.659,0.697
+P1 common label,LR,Canada -> UK,20,3069,43,0.639,0.736,0.72,0.805
+P1 common label,LR,UK -> Canada,20,4882,99,0.56,0.645,0.666,0.698
+P1 common label,GB,Canada -> UK,20,3069,43,0.716,0.737,0.664,0.775
+P1 common label,GB,UK -> Canada,20,4882,99,0.619,0.663,0.645,0.683
+P2 common label + same vessel groups,LR,Canada -> UK,20,2778,37,0.637,0.758,0.772,0.817
+P2 common label + same vessel groups,LR,UK -> Canada,20,4786,88,0.671,0.637,0.651,0.681
+P2 common label + same vessel groups,GB,Canada -> UK,20,2778,37,0.73,0.733,0.69,0.788
+P2 common label + same vessel groups,GB,UK -> Canada,20,4786,88,0.628,0.658,0.63,0.679
+"P3 (sensitivity) P2 + wind, visibility, weather",LR,Canada -> UK,20,2778,37,0.613,0.746,0.764,0.811
+"P3 (sensitivity) P2 + wind, visibility, weather",LR,UK -> Canada,20,4786,88,0.665,0.642,0.664,0.699
+"P3 (sensitivity) P2 + wind, visibility, weather",GB,Canada -> UK,20,2778,37,0.715,0.733,0.705,0.796
+"P3 (sensitivity) P2 + wind, visibility, weather",GB,UK -> Canada,20,4786,88,0.64,0.669,0.657,0.69

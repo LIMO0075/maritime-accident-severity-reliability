@@ -1,0 +1,13 @@
+country,model,dAUROC,dAUROC_lo,dAUROC_hi,dBrier,dBrier_lo,dBrier_hi
+Canada,Selected: EBM,0.02,-0.003,0.042,0.00011,-0.0001,0.00032
+Canada,[descriptive] CatBoost family winner,0.013,-0.018,0.044,-0.00022,-0.00059,0.00011
+Canada,[descriptive] EBM family winner,0.02,-0.002,0.043,0.00011,-0.0001,0.00031
+Canada,[descriptive] LR family winner,0.013,-0.004,0.031,0.0002,-1e-05,0.00042
+Canada,[descriptive] LR baseline family winner,0.0,0.0,0.0,0.0,0.0,0.0
+Canada,[descriptive] LightGBM family winner,-0.014,-0.039,0.014,0.00025,3e-05,0.00049
+UK,Selected: EBM,-0.012,-0.046,0.02,0.00011,-2e-05,0.00029
+UK,[descriptive] CatBoost family winner,0.002,-0.042,0.049,0.00015,-3e-05,0.00033
+UK,[descriptive] EBM family winner,-0.012,-0.045,0.019,0.00011,-3e-05,0.00028
+UK,[descriptive] LR family winner,0.005,-0.026,0.038,3e-05,-0.00011,0.00019
+UK,[descriptive] LR baseline family winner,0.0,0.0,0.0,0.0,0.0,0.0
+UK,[descriptive] LightGBM family winner,-0.017,-0.063,0.03,6e-05,-0.00019,0.00028

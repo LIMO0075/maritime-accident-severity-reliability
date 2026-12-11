@@ -1,0 +1,127 @@
+country,term,coefficient
+Canada,(intercept),-4.097
+Canada,c__VesselTypeDisplayEng_BARGE - CARGO SOLID,-0.1151
+Canada,c__VesselTypeDisplayEng_BARGE - LIQUID CARGO,0.2148
+Canada,c__VesselTypeDisplayEng_BARGE - OTHER,0.1016
+Canada,c__VesselTypeDisplayEng_BARGE - UNSPECIFIED,-0.1192
+Canada,c__VesselTypeDisplayEng_CARGO - LIQUID,-0.0807
+Canada,c__VesselTypeDisplayEng_CARGO - SOLID,0.4142
+Canada,c__VesselTypeDisplayEng_FERRY,-0.2522
+Canada,c__VesselTypeDisplayEng_FISHING,0.1533
+Canada,c__VesselTypeDisplayEng_Other Object,-0.0257
+Canada,c__VesselTypeDisplayEng_PASSENGER,-0.2083
+Canada,c__VesselTypeDisplayEng_RESEARCH/SURVEY- OTHER,-0.1222
+Canada,c__VesselTypeDisplayEng_SERVICE SHIP,-0.375
+Canada,c__VesselTypeDisplayEng_SURVEY/RESEARCH,-0.3191
+Canada,c__VesselTypeDisplayEng_Ships Boat,0.2671
+Canada,c__VesselTypeDisplayEng_TUG,0.1399
+Canada,c__VesselTypeDisplayEng_infrequent_sklearn,0.0732
+Canada,c__PropulsionTypeDisplayEng_AZIPOD,-0.2592
+Canada,c__PropulsionTypeDisplayEng_C.P. PROPELLER,-0.0287
+Canada,c__PropulsionTypeDisplayEng_CABLE,0.1166
+Canada,c__PropulsionTypeDisplayEng_MISSING,-0.1661
+Canada,c__PropulsionTypeDisplayEng_NONE,-0.0428
+Canada,c__PropulsionTypeDisplayEng_OUTBOARD,0.6468
+Canada,c__PropulsionTypeDisplayEng_PROPELLER,-0.0883
+Canada,c__PropulsionTypeDisplayEng_SAIL WITH AUXILIARY PROPULSION,-0.1442
+Canada,c__PropulsionTypeDisplayEng_UNKNOWN,-0.3555
+Canada,c__PropulsionTypeDisplayEng_WATER JET,0.4254
+Canada,c__PropulsionTypeDisplayEng_Z-DRIVE,-0.1832
+Canada,c__PropulsionTypeDisplayEng_infrequent_sklearn,-0.1742
+Canada,c__HullMaterialDisplayEng_ALUMINUM,-0.2256
+Canada,c__HullMaterialDisplayEng_COMPOSITE,-0.1862
+Canada,c__HullMaterialDisplayEng_FABRIC/GRP,-0.2631
+Canada,c__HullMaterialDisplayEng_FIBERGLASS OVER WOOD,0.9225
+Canada,c__HullMaterialDisplayEng_MISSING,-0.3536
+Canada,c__HullMaterialDisplayEng_REINFORCED PLASTIC,-0.2052
+Canada,c__HullMaterialDisplayEng_STEEL,0.2561
+Canada,c__HullMaterialDisplayEng_UNKNOWN,-0.2218
+Canada,c__HullMaterialDisplayEng_WOOD,0.2648
+Canada,c__HullMaterialDisplayEng_infrequent_sklearn,-0.2412
+Canada,c__ProvinceDisplayEng_BRITISH COLUMBIA (BC),-0.1054
+Canada,c__ProvinceDisplayEng_MANITOBA (MB),-0.2456
+Canada,c__ProvinceDisplayEng_NEW BRUNSWICK (NB),0.0485
+Canada,c__ProvinceDisplayEng_NEWFOUNDLAND AND LABRADOR (NL),-0.0338
+Canada,c__ProvinceDisplayEng_NORTHWEST TERRITORIES (NT),0.2114
+Canada,c__ProvinceDisplayEng_NOVA SCOTIA (NS),-0.3005
+Canada,c__ProvinceDisplayEng_NUNAVUT (NU),0.5387
+Canada,c__ProvinceDisplayEng_ONTARIO (ON),-0.3998
+Canada,c__ProvinceDisplayEng_Outside Provincial Boundaries,-0.0604
+Canada,c__ProvinceDisplayEng_PRINCE EDWARD ISLAND (PE),-0.0623
+Canada,c__ProvinceDisplayEng_QUEBEC (QC),0.1032
+Canada,c__ProvinceDisplayEng_infrequent_sklearn,0.0527
+Canada,c__AreaTypeDisplayEng_AT SEA (GENERAL),-0.0119
+Canada,c__AreaTypeDisplayEng_BAY,0.2282
+Canada,c__AreaTypeDisplayEng_CANAL,-0.1684
+Canada,c__AreaTypeDisplayEng_CHANNEL / STRAIT / SOUND,-0.1375
+Canada,c__AreaTypeDisplayEng_HARBOUR AREA,-0.1697
+Canada,c__AreaTypeDisplayEng_LAKE,0.3657
+Canada,c__AreaTypeDisplayEng_LOCK,-0.0152
+Canada,c__AreaTypeDisplayEng_RIVER,-0.2115
+Canada,c__AreaTypeDisplayEng_infrequent_sklearn,-0.133
+Canada,c__RoutingDisplayEng_Deep-water route,-0.2616
+Canada,c__RoutingDisplayEng_In a traffic lane,-0.3025
+Canada,c__RoutingDisplayEng_Inshore traffic zone,0.0017
+Canada,c__RoutingDisplayEng_Leaving or approaching TSS,0.3816
+Canada,c__RoutingDisplayEng_MISSING,-0.0137
+Canada,c__RoutingDisplayEng_No-routing system,0.3553
+Canada,c__RoutingDisplayEng_Precautionary area,0.1125
+Canada,c__RoutingDisplayEng_Recommended route,-0.1536
+Canada,c__RoutingDisplayEng_Recommended track,-0.0958
+Canada,c__RoutingDisplayEng_Separation zone,-0.1706
+Canada,c__RoutingDisplayEng_Two-way route,-0.0193
+Canada,c__RoutingDisplayEng_infrequent_sklearn,-0.0875
+Canada,n__foreign,0.1094
+Canada,n__log_len,-0.6321
+Canada,n__log_gt,-0.2611
+Canada,n__age,0.0262
+Canada,n__month,0.0884
+Canada,n__hour,0.0821
+Canada,n__missingindicator_foreign,0.0743
+Canada,n__missingindicator_log_len,-0.0344
+Canada,n__missingindicator_log_gt,0.1238
+Canada,n__missingindicator_age,0.014
+Canada,n__missingindicator_hour,0.0069
+UK,(intercept),-3.0595
+UK,c__Vessel_Category_L1_Fishing Vessel,0.5937
+UK,c__Vessel_Category_L1_Merchant Vessel >= 100gt,-0.2958
+UK,"c__Vessel_Category_L1_Small Commercial (under 100gt, excl. FVs)",-0.2648
+UK,c__Vessel_Category_L1_infrequent_sklearn,-0.0224
+UK,c__Ship_Craft_Type_L1_Cargo ship,-0.4642
+UK,c__Ship_Craft_Type_L1_Fishing vessel,0.5937
+UK,c__Ship_Craft_Type_L1_Inland waterway vessel,-0.3358
+UK,c__Ship_Craft_Type_L1_Passenger ship,-0.0718
+UK,c__Ship_Craft_Type_L1_Recreational craft,0.5294
+UK,c__Ship_Craft_Type_L1_Service ship,-0.2098
+UK,c__Ship_Craft_Type_L1_infrequent_sklearn,-0.0307
+UK,c__Hull_Material_Aluminium alloy,0.1137
+UK,c__Hull_Material_Composite materials,-0.3126
+UK,c__Hull_Material_GRP,0.3269
+UK,c__Hull_Material_Other,0.1649
+UK,c__Hull_Material_Steel,-0.3272
+UK,c__Hull_Material_Unknown,-0.1898
+UK,c__Hull_Material_Wood,0.2763
+UK,c__Hull_Material_infrequent_sklearn,-0.0415
+UK,c__State_Reporting_UK,-0.8613
+UK,c__State_Reporting_infrequent_sklearn,0.8721
+UK,c__Occurrence_Location_Coastal waters <= 12 nm,-0.3189
+UK,c__Occurrence_Location_Inland waters -> Channel,-0.0682
+UK,c__Occurrence_Location_Inland waters -> Lake,0.2674
+UK,c__Occurrence_Location_Inland waters -> River,-0.0199
+UK,"c__Occurrence_Location_Internal waters -> Channel, river",-0.1195
+UK,c__Occurrence_Location_Internal waters -> Port area,-0.4475
+UK,c__Occurrence_Location_Open sea -> Outside EEZ,0.6015
+UK,c__Occurrence_Location_Open sea -> Within EEZ,0.1576
+UK,c__Occurrence_Location_infrequent_sklearn,-0.0416
+UK,n__foreign,0.1561
+UK,n__age,0.0731
+UK,n__lgt,-0.594
+UK,n__llen,0.5999
+UK,n__month,0.2527
+UK,n__Latitude,0.1275
+UK,n__Longitude,0.0679
+UK,n__missingindicator_age,0.0008
+UK,n__missingindicator_lgt,0.2005
+UK,n__missingindicator_llen,-0.2255
+UK,n__missingindicator_Latitude,-0.0152
+UK,n__missingindicator_Longitude,-0.0152

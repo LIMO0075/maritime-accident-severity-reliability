@@ -1,0 +1,3 @@
+dataset,n_train,n_cal,cal_severe,n_test,test_severe,test_AUROC,coverage_severe,coverage_not_severe,share_not-severe_only,share_both,share_severe_only,share_empty,severe_get_severe_only,severe_get_both,severe_get_not_severe_only
+Canada,6680,2267,41,4882,113,0.697,0.876,0.915,0.34,0.571,0.088,0.0,0.239,0.637,0.124
+UK,2093,2476,40,3069,44,0.766,1.0,0.909,0.073,0.831,0.096,0.0,0.477,0.523,0.0

@@ -1,0 +1,8 @@
+dataset,leaky_CV_AUROC,inside_folds_CV_AUROC,heldout_AUROC
+"Canada, facts only",1.0,0.669,0.668
+"Canada, S4 facts (sensitivity)",1.0,0.811,0.795
+"UK commercial, facts only",1.0,0.732,0.768
+"UK commercial, S4 facts (sensitivity)",1.0,0.754,0.768
+"223-case table, facts only",0.893,0.647,0.646
+"223-case table, original rung 1 (sensitivity)",0.894,0.625,0.662
+"223-case table, all inputs",0.948,0.827,0.837

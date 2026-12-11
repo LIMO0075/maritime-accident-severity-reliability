@@ -1,0 +1,19 @@
+country,subset,period,n,severe_common,severe_own,rate_common
+Canada,A cargo + passenger (harmonised groups),full,5274,49,54,0.0093
+Canada,A cargo + passenger (harmonised groups),train,3326,30,35,0.009
+Canada,A cargo + passenger (harmonised groups),test,1948,19,19,0.0098
+UK,A cargo + passenger (harmonised groups),full,4300,27,27,0.0063
+UK,A cargo + passenger (harmonised groups),train,2528,15,15,0.0059
+UK,A cargo + passenger (harmonised groups),test,1772,12,12,0.0068
+Canada,"B merchant >=100 GT: Canada cargo/tanker/passenger/ferry types with GT>=100; UK category ""Merchant Vessel >= 100gt"" and cargo/passenger type with recorded GT>=100",full,4638,31,35,0.0067
+Canada,"B merchant >=100 GT: Canada cargo/tanker/passenger/ferry types with GT>=100; UK category ""Merchant Vessel >= 100gt"" and cargo/passenger type with recorded GT>=100",train,2915,19,23,0.0065
+Canada,"B merchant >=100 GT: Canada cargo/tanker/passenger/ferry types with GT>=100; UK category ""Merchant Vessel >= 100gt"" and cargo/passenger type with recorded GT>=100",test,1723,12,12,0.007
+UK,"B merchant >=100 GT: Canada cargo/tanker/passenger/ferry types with GT>=100; UK category ""Merchant Vessel >= 100gt"" and cargo/passenger type with recorded GT>=100",full,4175,25,25,0.006
+UK,"B merchant >=100 GT: Canada cargo/tanker/passenger/ferry types with GT>=100; UK category ""Merchant Vessel >= 100gt"" and cargo/passenger type with recorded GT>=100",train,2464,15,15,0.0061
+UK,"B merchant >=100 GT: Canada cargo/tanker/passenger/ferry types with GT>=100; UK category ""Merchant Vessel >= 100gt"" and cargo/passenger type with recorded GT>=100",test,1711,10,10,0.0058
+Canada,B2 merchant >=100 GT incl. service ships and tugs (broad),full,5479,36,41,0.0066
+Canada,B2 merchant >=100 GT incl. service ships and tugs (broad),train,3431,20,24,0.0058
+Canada,B2 merchant >=100 GT incl. service ships and tugs (broad),test,2048,16,17,0.0078
+UK,B2 merchant >=100 GT incl. service ships and tugs (broad),full,4903,27,28,0.0055
+UK,B2 merchant >=100 GT incl. service ships and tugs (broad),train,2886,17,17,0.0059
+UK,B2 merchant >=100 GT incl. service ships and tugs (broad),test,2017,10,11,0.005

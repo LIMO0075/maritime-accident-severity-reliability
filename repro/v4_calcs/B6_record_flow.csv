@@ -1,0 +1,12 @@
+country,step,records
+Canada,occurrence rows in raw file,88177
+Canada,"unique occurrences, all years (1975–2026)",48924
+Canada,occurrences 1995–2013 (sensitivity windows),13332
+Canada,occurrences 2014 onward (main sample),13829
+Canada,  of which severe (main label),325
+Canada,  training 2014–2021 / test 2022+,8947 / 4882
+UK,occurrences in raw file,9063.0
+UK,recreational craft excluded,1425.0
+UK,commercial-vessel occurrences (main sample),7638.0
+UK,  of which severe (Very Serious),115.0
+UK,  training ≤2023 / test 2024+,4569.0 / 3069.0

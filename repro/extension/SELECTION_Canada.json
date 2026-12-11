@@ -1,0 +1,23 @@
+{
+ "country": "Canada",
+ "selected_family": "EBM",
+ "params": {
+  "interactions": 5,
+  "learning_rate": 0.005
+ },
+ "weight": "none",
+ "calibration": "platt",
+ "train_base_rate": 0.023695093327372303,
+ "n_train": 8947,
+ "severe_train": 212,
+ "n_validation": 4703,
+ "severe_validation": 88,
+ "validation_years": [
+  2018,
+  2019,
+  2020,
+  2021
+ ],
+ "locked_file_sha256": "845a84915a7fb7bdcc17a09b4a170d5fc0673a720f2ccd71d2ccf267da2c5c2b",
+ "locked_at_utc": "2026-10-29T03:33:49.318881+00:00"
+}

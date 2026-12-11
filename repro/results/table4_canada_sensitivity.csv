@@ -1,0 +1,5 @@
+setting,label,n_train,severe_train,n_test,n_severe,base_rate,AUROC,AUROC_lo,AUROC_hi,AUPRC,AUPRC_lo,AUPRC_hi,Brier,cal_slope,top5th_pred,top5th_obs,top10pct_capture,Brier_constant
+"Main: train 2014-2021, test 2022+",y_main,8947,212,4882,113,0.0231,0.712,0.664,0.756,0.083,0.053,0.14,0.0221,1.03,0.052,0.052,0.301,0.0226
+"Same windows, label without IMO class",y_noimo,8947,198,4882,104,0.0213,0.696,0.648,0.742,0.079,0.047,0.136,0.0204,0.9,0.049,0.044,0.269,0.0208
+"Train 1995-2013, test 2014+, label without IMO class",y_noimo,13332,993,13829,302,0.0218,0.663,0.634,0.691,0.068,0.049,0.097,0.0262,0.68,0.17,0.039,0.215,0.0241
+"Train 1995-2021, test 2022+, label without IMO class",y_noimo,22279,1191,4882,104,0.0213,0.7,0.65,0.746,0.091,0.054,0.144,0.0204,0.88,0.06,0.046,0.288,0.0219

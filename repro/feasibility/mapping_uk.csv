@@ -1,0 +1,83 @@
+Vessel_Category_L1,Ship_Craft_Type_L1,Ship_Craft_Type_L2,grp,n,severe_common
+Fishing Vessel,Fishing vessel,Dredger,fishing,50,6
+Fishing Vessel,Fishing vessel,Gillnetter,fishing,18,1
+Fishing Vessel,Fishing vessel,Liner,fishing,9,2
+Fishing Vessel,Fishing vessel,Multipurpose,fishing,62,2
+Fishing Vessel,Fishing vessel,Offshore supply ship,fishing,1,0
+Fishing Vessel,Fishing vessel,Only passenger,fishing,1,0
+Fishing Vessel,Fishing vessel,Other,fishing,96,3
+Fishing Vessel,Fishing vessel,Potter,fishing,268,22
+Fishing Vessel,Fishing vessel,Seiner,fishing,7,0
+Fishing Vessel,Fishing vessel,Trawler,fishing,420,21
+Fishing Vessel,Fishing vessel,,fishing,36,2
+Merchant Vessel >= 100gt,Cargo ship,Liquid Cargo,cargo,636,4
+Merchant Vessel >= 100gt,Cargo ship,Solid Cargo,cargo,2101,12
+Merchant Vessel >= 100gt,Cargo ship,,cargo,1,0
+Merchant Vessel >= 100gt,Inland waterway vessel,Barge,other,9,0
+Merchant Vessel >= 100gt,Inland waterway vessel,Other,other,1,0
+Merchant Vessel >= 100gt,Inland waterway vessel,Passenger,other,64,0
+Merchant Vessel >= 100gt,Inland waterway vessel,Tanquer,other,1,0
+Merchant Vessel >= 100gt,Inland waterway vessel,Tug,other,96,1
+Merchant Vessel >= 100gt,Inland waterway vessel,Worksite craft,other,2,0
+Merchant Vessel >= 100gt,Passenger ship,Only passenger,passenger,903,7
+Merchant Vessel >= 100gt,Passenger ship,Passenger and Ro-Ro cargo,passenger,513,2
+Merchant Vessel >= 100gt,Passenger ship,Passenger and general cargo,passenger,16,0
+Merchant Vessel >= 100gt,Passenger ship,,passenger,5,0
+Merchant Vessel >= 100gt,Recreational craft,Historical craft,other,4,0
+Merchant Vessel >= 100gt,Recreational craft,Motorboat,other,5,0
+Merchant Vessel >= 100gt,Recreational craft,Sailboat (aux. motor),other,30,2
+Merchant Vessel >= 100gt,Recreational craft,Sailboat (sail only),other,1,0
+Merchant Vessel >= 100gt,Service ship,Dredger,service,115,0
+Merchant Vessel >= 100gt,Service ship,Factory ship,service,2,0
+Merchant Vessel >= 100gt,Service ship,Floating platform,service,2,0
+Merchant Vessel >= 100gt,Service ship,MODU,service,1,0
+Merchant Vessel >= 100gt,Service ship,Multi-purpose,service,8,0
+Merchant Vessel >= 100gt,Service ship,Offshore supply ship,service,200,1
+Merchant Vessel >= 100gt,Service ship,Other,service,174,0
+Merchant Vessel >= 100gt,Service ship,Other offshore ship,service,91,0
+Merchant Vessel >= 100gt,Service ship,Research ship,service,51,1
+Merchant Vessel >= 100gt,Service ship,Special purpose ship,service,16,0
+Merchant Vessel >= 100gt,Service ship,Tug (Towing/Pushing),service,66,0
+Merchant Vessel >= 100gt,Service ship,,service,2,0
+Merchant Vessel >= 100gt,Unknown,Tug (Towing/Pushing),other,1,0
+Other - Assorted,Fixed offshore drilling units,Offshore supply ship,service,1,0
+Other - Assorted,Fixed offshore drilling units,,service,1,0
+Other - Assorted,Navy ship,Canoe/Kayak,other,1,0
+Other - Assorted,Navy ship,Motorboat,other,1,0
+Other - Assorted,Navy ship,Multi-purpose,other,1,0
+Other - Assorted,Navy ship,Other,other,1,0
+Other - Assorted,Navy ship,Solid Cargo,other,1,0
+Other - Assorted,Navy ship,Tug,other,1,0
+Other - Assorted,Navy ship,Tug (Towing/Pushing),other,1,0
+Other - Assorted,Navy ship,,other,8,0
+Other - Assorted,Unknown,Sailboat (aux. motor),other,1,0
+Other - Assorted,Unknown,,other,3,0
+"Small Commercial (under 100gt, excl. FVs)",Cargo ship,Liquid Cargo,cargo,7,0
+"Small Commercial (under 100gt, excl. FVs)",Cargo ship,Solid Cargo,cargo,14,0
+"Small Commercial (under 100gt, excl. FVs)",Inland waterway vessel,Barge,other,4,0
+"Small Commercial (under 100gt, excl. FVs)",Inland waterway vessel,Other,other,12,0
+"Small Commercial (under 100gt, excl. FVs)",Inland waterway vessel,Passenger,other,74,2
+"Small Commercial (under 100gt, excl. FVs)",Inland waterway vessel,Recreational craft,other,34,2
+"Small Commercial (under 100gt, excl. FVs)",Inland waterway vessel,Tug,other,27,0
+"Small Commercial (under 100gt, excl. FVs)",Inland waterway vessel,Worksite craft,other,9,0
+"Small Commercial (under 100gt, excl. FVs)",Passenger ship,Only passenger,passenger,95,2
+"Small Commercial (under 100gt, excl. FVs)",Passenger ship,Passenger and Ro-Ro cargo,passenger,7,0
+"Small Commercial (under 100gt, excl. FVs)",Passenger ship,Passenger and general cargo,passenger,2,0
+"Small Commercial (under 100gt, excl. FVs)",Recreational craft,Canoe/Kayak,other,2,0
+"Small Commercial (under 100gt, excl. FVs)",Recreational craft,Historical craft,other,3,0
+"Small Commercial (under 100gt, excl. FVs)",Recreational craft,Inflatable,other,4,0
+"Small Commercial (under 100gt, excl. FVs)",Recreational craft,Motorboat,other,167,9
+"Small Commercial (under 100gt, excl. FVs)",Recreational craft,Other craft,other,3,1
+"Small Commercial (under 100gt, excl. FVs)",Recreational craft,Personal watercraft,other,3,0
+"Small Commercial (under 100gt, excl. FVs)",Recreational craft,Sailboat (aux. motor),other,168,1
+"Small Commercial (under 100gt, excl. FVs)",Recreational craft,Sailboat (sail only),other,17,1
+"Small Commercial (under 100gt, excl. FVs)",Service ship,Dredger,service,5,1
+"Small Commercial (under 100gt, excl. FVs)",Service ship,Multi-purpose,service,10,1
+"Small Commercial (under 100gt, excl. FVs)",Service ship,Offshore supply ship,service,24,0
+"Small Commercial (under 100gt, excl. FVs)",Service ship,Other,service,206,2
+"Small Commercial (under 100gt, excl. FVs)",Service ship,Other offshore ship,service,27,0
+"Small Commercial (under 100gt, excl. FVs)",Service ship,Research ship,service,8,1
+"Small Commercial (under 100gt, excl. FVs)",Service ship,SAR craft,service,542,1
+"Small Commercial (under 100gt, excl. FVs)",Service ship,Special purpose ship,service,21,1
+"Small Commercial (under 100gt, excl. FVs)",Service ship,Tug (Towing/Pushing),service,36,0
+"Small Commercial (under 100gt, excl. FVs)",Unknown,,other,1,0

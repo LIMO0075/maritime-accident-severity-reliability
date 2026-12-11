@@ -1,0 +1,25 @@
+version,model,direction,n_train,n_test,n_severe,base_rate,AUROC,AUROC_lo,AUROC_hi,AUPRC,AUPRC_lo,AUPRC_hi,Brier,cal_slope,top5th_pred,top5th_obs,top10pct_capture,Brier_constant
+"T-S2 (primary) common label, same vessel groups, vessel + basic occurrence",LR,Canada -> UK,13543,6877,95,0.0138,0.642,0.578,0.7,0.033,0.022,0.053,0.0136,0.61,0.036,0.028,0.242,0.0137
+"T-S2 (primary) common label, same vessel groups, vessel + basic occurrence",LR,UK -> Canada,6877,13543,270,0.0199,0.623,0.593,0.659,0.03,0.026,0.039,0.0236,0.34,0.156,0.032,0.144,0.0196
+"T-S2 (primary) common label, same vessel groups, vessel + basic occurrence",GB,Canada -> UK,13543,6877,95,0.0138,0.72,0.663,0.772,0.035,0.025,0.052,0.0137,0.74,0.05,0.039,0.358,0.0137
+"T-S2 (primary) common label, same vessel groups, vessel + basic occurrence",GB,UK -> Canada,6877,13543,270,0.0199,0.607,0.573,0.638,0.037,0.027,0.055,0.0218,0.31,0.124,0.027,0.148,0.0196
+T-S2 without ship length (check),LR,Canada -> UK,13543,6877,95,0.0138,0.726,0.668,0.777,0.041,0.03,0.06,0.0135,0.93,0.033,0.036,0.389,0.0137
+T-S2 without ship length (check),LR,UK -> Canada,6877,13543,270,0.0199,0.631,0.601,0.665,0.031,0.026,0.041,0.023,0.33,0.147,0.032,0.156,0.0196
+T-S2 without ship length (check),GB,Canada -> UK,13543,6877,95,0.0138,0.719,0.667,0.773,0.033,0.024,0.046,0.0137,0.65,0.052,0.036,0.337,0.0137
+T-S2 without ship length (check),GB,UK -> Canada,6877,13543,270,0.0199,0.622,0.59,0.653,0.031,0.026,0.044,0.023,0.28,0.142,0.032,0.174,0.0196
+"B0 own labels, 10 shared variables",LR,Canada -> UK,13829,7638,115,0.0151,0.645,0.592,0.699,0.033,0.024,0.055,0.015,0.6,0.06,0.029,0.27,0.0149
+"B0 own labels, 10 shared variables",LR,UK -> Canada,7638,13829,325,0.0235,0.595,0.557,0.632,0.044,0.036,0.058,0.0235,0.25,0.089,0.04,0.237,0.023
+"B0 own labels, 10 shared variables",GB,Canada -> UK,13829,7638,115,0.0151,0.677,0.629,0.725,0.031,0.023,0.05,0.0156,0.59,0.076,0.032,0.243,0.0149
+"B0 own labels, 10 shared variables",GB,UK -> Canada,7638,13829,325,0.0235,0.625,0.596,0.654,0.044,0.035,0.061,0.0237,0.39,0.094,0.035,0.178,0.023
+P1 common label,LR,Canada -> UK,13829,7638,114,0.0149,0.633,0.58,0.687,0.029,0.021,0.045,0.015,0.5,0.06,0.027,0.237,0.0147
+P1 common label,LR,UK -> Canada,7638,13829,292,0.0211,0.588,0.549,0.626,0.039,0.032,0.054,0.0214,0.23,0.09,0.036,0.229,0.0207
+P1 common label,GB,Canada -> UK,13829,7638,114,0.0149,0.736,0.691,0.779,0.037,0.027,0.063,0.0151,0.72,0.063,0.035,0.316,0.0147
+P1 common label,GB,UK -> Canada,7638,13829,292,0.0211,0.631,0.599,0.66,0.042,0.032,0.061,0.0214,0.41,0.091,0.034,0.192,0.0207
+P2 common label + same vessel groups,LR,Canada -> UK,13543,6877,95,0.0138,0.632,0.565,0.688,0.029,0.02,0.05,0.0138,0.52,0.053,0.023,0.242,0.0137
+P2 common label + same vessel groups,LR,UK -> Canada,6877,13543,270,0.0199,0.646,0.614,0.682,0.032,0.027,0.041,0.0239,0.37,0.162,0.04,0.159,0.0196
+P2 common label + same vessel groups,GB,Canada -> UK,13543,6877,95,0.0138,0.735,0.684,0.784,0.043,0.026,0.069,0.0144,0.65,0.064,0.034,0.358,0.0137
+P2 common label + same vessel groups,GB,UK -> Canada,6877,13543,270,0.0199,0.618,0.585,0.649,0.036,0.026,0.053,0.0219,0.34,0.126,0.027,0.163,0.0196
+"P3 (sensitivity) P2 + wind, visibility, weather",LR,Canada -> UK,13543,6877,95,0.0138,0.614,0.554,0.666,0.023,0.016,0.034,0.014,0.41,0.059,0.021,0.179,0.0137
+"P3 (sensitivity) P2 + wind, visibility, weather",LR,UK -> Canada,6877,13543,270,0.0199,0.641,0.611,0.676,0.032,0.027,0.043,0.0265,0.35,0.194,0.036,0.185,0.0196
+"P3 (sensitivity) P2 + wind, visibility, weather",GB,Canada -> UK,13543,6877,95,0.0138,0.707,0.657,0.756,0.029,0.021,0.042,0.0149,0.55,0.071,0.03,0.284,0.0137
+"P3 (sensitivity) P2 + wind, visibility, weather",GB,UK -> Canada,6877,13543,270,0.0199,0.627,0.595,0.659,0.034,0.028,0.048,0.022,0.37,0.127,0.03,0.196,0.0196

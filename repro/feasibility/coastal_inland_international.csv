@@ -1,0 +1,21 @@
+country,indicator,level,n,severe_common,test_n
+Canada,water,coastal/sea,1569,26,513
+Canada,water,inland,1996,15,741
+Canada,water,missing,2,0,2
+Canada,water,port,1707,8,692
+Canada,voyage,domestic,4833,43,1772
+Canada,voyage,international,389,5,161
+Canada,voyage,missing,52,1,15
+Canada,flag,foreign,2501,13,970
+Canada,flag,missing,11,1,5
+Canada,flag,national,2762,35,973
+UK,water,coastal <=12 nm,1495,8,720
+UK,water,inland,96,0,43
+UK,water,internal waters,41,0,13
+UK,water,missing,1,0,0
+UK,water,open sea,385,6,158
+UK,water,port,2282,13,838
+UK,voyage,not recorded,4300,27,1772
+UK,flag,foreign,2706,15,1175
+UK,flag,missing,1,0,1
+UK,flag,national,1593,12,596

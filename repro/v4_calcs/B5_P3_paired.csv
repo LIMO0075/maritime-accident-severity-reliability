@@ -1,0 +1,5 @@
+version,model,direction,AUROC_local,AUROC_transferred,difference,diff_lo,diff_hi
+"P3 (sensitivity) P2 + wind, visibility, weath",LR,Canada -> UK,0.811,0.613,0.198,0.119,0.267
+"P3 (sensitivity) P2 + wind, visibility, weath",LR,UK -> Canada,0.699,0.665,0.034,-0.02,0.088
+"P3 (sensitivity) P2 + wind, visibility, weath",GB,Canada -> UK,0.796,0.715,0.081,0.017,0.147
+"P3 (sensitivity) P2 + wind, visibility, weath",GB,UK -> Canada,0.69,0.64,0.051,-0.018,0.12

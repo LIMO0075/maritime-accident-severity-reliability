@@ -1,0 +1,25 @@
+version,model,direction,repeats,AUROC_source_only,AUROC_source_plus_20pct_target,AUROC_target_20pct_only
+"T-S2 (primary) common label, same vessel groups, vessel + basic occurrence",LR,Canada -> UK,20,0.641,0.74,0.762
+"T-S2 (primary) common label, same vessel groups, vessel + basic occurrence",LR,UK -> Canada,20,0.625,0.644,0.649
+"T-S2 (primary) common label, same vessel groups, vessel + basic occurrence",GB,Canada -> UK,20,0.718,0.742,0.715
+"T-S2 (primary) common label, same vessel groups, vessel + basic occurrence",GB,UK -> Canada,20,0.608,0.67,0.64
+T-S2 without ship length (check),LR,Canada -> UK,20,0.724,0.736,0.739
+T-S2 without ship length (check),LR,UK -> Canada,20,0.633,0.644,0.643
+T-S2 without ship length (check),GB,Canada -> UK,20,0.717,0.733,0.7
+T-S2 without ship length (check),GB,UK -> Canada,20,0.624,0.668,0.635
+"B0 own labels, 10 shared variables",LR,Canada -> UK,20,0.644,0.739,0.728
+"B0 own labels, 10 shared variables",LR,UK -> Canada,20,0.597,0.693,0.701
+"B0 own labels, 10 shared variables",GB,Canada -> UK,20,0.674,0.753,0.702
+"B0 own labels, 10 shared variables",GB,UK -> Canada,20,0.625,0.689,0.673
+P1 common label,LR,Canada -> UK,20,0.632,0.735,0.728
+P1 common label,LR,UK -> Canada,20,0.591,0.689,0.702
+P1 common label,GB,Canada -> UK,20,0.734,0.75,0.701
+P1 common label,GB,UK -> Canada,20,0.631,0.69,0.676
+P2 common label + same vessel groups,LR,Canada -> UK,20,0.632,0.752,0.757
+P2 common label + same vessel groups,LR,UK -> Canada,20,0.647,0.678,0.681
+P2 common label + same vessel groups,GB,Canada -> UK,20,0.734,0.762,0.718
+P2 common label + same vessel groups,GB,UK -> Canada,20,0.619,0.691,0.665
+"P3 (sensitivity) P2 + wind, visibility, weather",LR,Canada -> UK,20,0.615,0.748,0.745
+"P3 (sensitivity) P2 + wind, visibility, weather",LR,UK -> Canada,20,0.642,0.682,0.686
+"P3 (sensitivity) P2 + wind, visibility, weather",GB,Canada -> UK,20,0.706,0.756,0.718
+"P3 (sensitivity) P2 + wind, visibility, weather",GB,UK -> Canada,20,0.629,0.699,0.676

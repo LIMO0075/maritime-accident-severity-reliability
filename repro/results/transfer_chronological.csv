@@ -1,0 +1,17 @@
+version,model,direction,design,source_years,source_n,source_severe,test,test_n,test_severe,AUROC_local,AUROC_transferred,AUROC_lo,AUROC_hi,diff_local_minus_transferred,diff_lo,diff_hi,obs_over_exp,slope,obs_over_exp_recal,AUROC_source_plus_20pct
+"T-S2 (primary) common label, same vessel",LR,Canada -> UK,retrospective (all source years),2014-2026,13543,270,UK 2024+,2778,37,0.808,0.661,0.553,0.758,0.147,0.078,0.211,0.78,0.75,0.99,0.75
+"T-S2 (primary) common label, same vessel",LR,Canada -> UK,chronological (source years before test),2014-2023,10940,220,UK 2024+,2778,37,0.808,0.679,0.574,0.774,0.129,0.062,0.198,0.78,0.77,0.98,0.76
+"T-S2 (primary) common label, same vessel",LR,UK -> Canada,retrospective (all source years),2020-2026,6877,95,Canada 2022+,4786,88,0.687,0.65,0.592,0.703,0.037,-0.017,0.092,0.41,0.44,0.96,0.618
+"T-S2 (primary) common label, same vessel",LR,UK -> Canada,chronological (source years before test),2020-2021,1871,24,Canada 2022+,4786,88,0.687,0.544,0.484,0.601,0.143,0.066,0.218,0.94,0.11,0.86,0.651
+"T-S2 (primary) common label, same vessel",GB,Canada -> UK,retrospective (all source years),2014-2026,13543,270,UK 2024+,2778,37,0.769,0.707,0.608,0.799,0.061,-0.014,0.136,0.74,0.69,0.95,0.708
+"T-S2 (primary) common label, same vessel",GB,Canada -> UK,chronological (source years before test),2014-2023,10940,220,UK 2024+,2778,37,0.769,0.702,0.601,0.797,0.067,0.003,0.13,0.7,1.03,1.01,0.738
+"T-S2 (primary) common label, same vessel",GB,UK -> Canada,retrospective (all source years),2020-2026,6877,95,Canada 2022+,4786,88,0.663,0.605,0.539,0.671,0.059,-0.013,0.129,0.46,0.29,0.94,0.637
+"T-S2 (primary) common label, same vessel",GB,UK -> Canada,chronological (source years before test),2020-2021,1871,24,Canada 2022+,4786,88,0.663,0.638,0.586,0.69,0.026,-0.033,0.082,0.89,0.29,0.91,0.647
+T-S2 without ship length (check),LR,Canada -> UK,retrospective (all source years),2014-2026,13543,270,UK 2024+,2778,37,0.769,0.744,0.648,0.829,0.025,-0.017,0.063,1.06,1.08,0.95,0.75
+T-S2 without ship length (check),LR,Canada -> UK,chronological (source years before test),2014-2023,10940,220,UK 2024+,2778,37,0.769,0.743,0.647,0.826,0.026,-0.017,0.063,1.02,1.02,0.96,0.752
+T-S2 without ship length (check),LR,UK -> Canada,retrospective (all source years),2020-2026,6877,95,Canada 2022+,4786,88,0.683,0.654,0.598,0.706,0.028,-0.017,0.078,0.44,0.4,0.96,0.621
+T-S2 without ship length (check),LR,UK -> Canada,chronological (source years before test),2020-2021,1871,24,Canada 2022+,4786,88,0.683,0.521,0.455,0.582,0.161,0.081,0.242,0.9,0.04,0.86,0.641
+T-S2 without ship length (check),GB,Canada -> UK,retrospective (all source years),2014-2026,13543,270,UK 2024+,2778,37,0.736,0.695,0.591,0.788,0.041,-0.023,0.112,0.8,0.56,0.92,0.696
+T-S2 without ship length (check),GB,Canada -> UK,chronological (source years before test),2014-2023,10940,220,UK 2024+,2778,37,0.736,0.731,0.644,0.813,0.005,-0.053,0.065,0.85,1.22,0.96,0.729
+T-S2 without ship length (check),GB,UK -> Canada,retrospective (all source years),2020-2026,6877,95,Canada 2022+,4786,88,0.655,0.638,0.577,0.702,0.017,-0.053,0.089,0.46,0.31,0.95,0.634
+T-S2 without ship length (check),GB,UK -> Canada,chronological (source years before test),2020-2021,1871,24,Canada 2022+,4786,88,0.655,0.616,0.559,0.667,0.039,-0.021,0.097,0.93,0.24,0.92,0.64

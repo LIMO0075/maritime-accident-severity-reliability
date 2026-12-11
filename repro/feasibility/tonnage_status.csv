@@ -1,0 +1,14 @@
+country,category,gt_status,n,severe_common
+Canada,CARGO - LIQUID,<100,3,0
+Canada,CARGO - LIQUID,>=100,536,2
+Canada,CARGO - SOLID,<100,14,1
+Canada,CARGO - SOLID,>=100,3030,18
+Canada,FERRY,<100,36,1
+Canada,FERRY,>=100,792,8
+Canada,PASSENGER,<100,310,9
+Canada,PASSENGER,>=100,280,3
+Canada,PASSENGER,missing,4,0
+Canada,PASSENGER,zero,2,0
+UK,Merchant Vessel >= 100gt,>=100,4175,25
+UK,"Small Commercial (under 100gt, excl. FVs)",<100,110,2
+UK,"Small Commercial (under 100gt, excl. FVs)",zero,15,0

@@ -1,0 +1,21 @@
+{
+ "country": "UK",
+ "selected_family": "EBM",
+ "params": {
+  "interactions": 0,
+  "learning_rate": 0.005
+ },
+ "weight": "none",
+ "calibration": "none",
+ "train_base_rate": 0.015539505362223682,
+ "n_train": 4569,
+ "severe_train": 71,
+ "n_validation": 2476,
+ "severe_validation": 40,
+ "validation_years": [
+  2022,
+  2023
+ ],
+ "locked_file_sha256": "9aa9643134373fd45b23613438edf39d48287b829a3e1b0e96c32f89ec7d22a2",
+ "locked_at_utc": "2026-10-29T03:28:53.771782+00:00"
+}

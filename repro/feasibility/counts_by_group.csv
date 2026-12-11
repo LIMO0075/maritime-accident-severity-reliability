@@ -1,0 +1,43 @@
+country,subset,period,n,severe_common,severe_own,rate_common
+Canada,fishing,full,6527,178,200,0.0273
+Canada,fishing,train,4331,124,137,0.0286
+Canada,fishing,test,2196,54,63,0.0246
+Canada,cargo,full,3850,28,32,0.0073
+Canada,cargo,train,2447,19,23,0.0078
+Canada,cargo,test,1403,9,9,0.0064
+Canada,passenger,full,1424,21,22,0.0147
+Canada,passenger,train,879,11,12,0.0125
+Canada,passenger,test,545,10,10,0.0183
+Canada,service,full,1742,43,47,0.0247
+Canada,service,train,1100,28,29,0.0255
+Canada,service,test,642,15,18,0.0234
+Canada,other,full,286,22,24,0.0769
+Canada,other,train,190,11,11,0.0579
+Canada,other,test,96,11,13,0.1146
+Canada,four groups (V1 transfer population),full,13543,270,301,0.0199
+Canada,four groups (V1 transfer population),train,8757,182,201,0.0208
+Canada,four groups (V1 transfer population),test,4786,88,100,0.0184
+Canada,all,full,13829,292,325,0.0211
+Canada,all,train,8947,193,212,0.0216
+Canada,all,test,4882,99,113,0.0203
+UK,fishing,full,968,59,59,0.061
+UK,fishing,train,678,36,36,0.0531
+UK,fishing,test,290,23,23,0.0793
+UK,cargo,full,2759,16,16,0.0058
+UK,cargo,train,1562,8,8,0.0051
+UK,cargo,test,1197,8,8,0.0067
+UK,passenger,full,1541,11,11,0.0071
+UK,passenger,train,966,7,7,0.0072
+UK,passenger,test,575,4,4,0.007
+UK,service,full,1609,9,10,0.0056
+UK,service,train,893,7,7,0.0078
+UK,service,test,716,2,3,0.0028
+UK,other,full,761,19,19,0.025
+UK,other,train,470,13,13,0.0277
+UK,other,test,291,6,6,0.0206
+UK,four groups (V1 transfer population),full,6877,95,96,0.0138
+UK,four groups (V1 transfer population),train,4099,58,58,0.0141
+UK,four groups (V1 transfer population),test,2778,37,38,0.0133
+UK,all,full,7638,114,115,0.0149
+UK,all,train,4569,71,71,0.0155
+UK,all,test,3069,43,44,0.014

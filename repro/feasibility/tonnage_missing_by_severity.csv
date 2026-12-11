@@ -1,0 +1,3 @@
+country,n,gt_missing_or_zero,share,severe_rate_if_gt_missing,severe_rate_if_gt_recorded
+Canada,5274,18,0.003,0.0556,0.0091
+UK,4300,15,0.003,0.0,0.0063

@@ -1,0 +1,40 @@
+dataset,variable,group,AUROC_missing_alone_v3_all_years,flag_v3_all_years,AUROC_missing_alone_training_only,flag_training_only,missing_share
+Canada,VesselTypeDisplayEng,Stable vessel characteristics,0.5,,0.5,,0.0
+Canada,PropulsionTypeDisplayEng,Stable vessel characteristics,0.468,,0.491,,0.163
+Canada,HullMaterialDisplayEng,Stable vessel characteristics,0.466,,0.486,,0.124
+Canada,foreign,Stable vessel characteristics,0.469,,0.479,,0.03
+Canada,log_len,Stable vessel characteristics,0.493,,0.498,,0.015
+Canada,log_gt,Stable vessel characteristics,0.449,,0.467,,0.058
+Canada,age,Stable vessel characteristics,0.424,,0.45,,0.252
+Canada,ProvinceDisplayEng,Basic occurrence information,0.5,,0.5,,0.0
+Canada,AreaTypeDisplayEng,Basic occurrence information,0.5,,0.5,,0.0
+Canada,RoutingDisplayEng,Basic occurrence information,0.501,,0.512,,0.293
+Canada,month,Basic occurrence information,0.5,,0.5,,0.0
+Canada,hour,Basic occurrence information,0.501,,0.5,,0.005
+Canada,LightConditionDisplayEng,Environmental observations,0.536,,0.576,,0.399
+Canada,WeatherConditionDisplayEng,Environmental observations,0.586,,0.58,,0.457
+Canada,SeaStateDisplayEng,Environmental observations,0.56,,0.57,,0.453
+Canada,VisibilityDistance_Nm,Environmental observations,0.51,,0.527,,0.585
+Canada,WindSpeed_Knots,Environmental observations,0.536,,0.516,,0.617
+Canada,AirTemp_Celsius,Environmental observations,0.555,,0.549,,0.841
+Canada,CargoCategoryDisplayEng,Uncertain timing (voyage or event detail),0.637,recording depends on severity,0.656,recording depends on severity,0.871
+Canada,NumberOfCrew,Uncertain timing (voyage or event detail),0.625,recording depends on severity,0.649,recording depends on severity,0.688
+Canada,NumberOfPass,Uncertain timing (voyage or event detail),0.5,,0.5,,0.0
+UK commercial,Vessel_Category_L1,Stable vessel characteristics,0.5,,0.5,,0.0
+UK commercial,Ship_Craft_Type_L1,Stable vessel characteristics,0.5,,0.5,,0.001
+UK commercial,Hull_Material,Stable vessel characteristics,0.498,,0.502,,0.005
+UK commercial,foreign,Stable vessel characteristics,0.5,,0.5,,0.0
+UK commercial,age,Stable vessel characteristics,0.49,,0.488,,0.019
+UK commercial,lgt,Stable vessel characteristics,0.479,,0.481,,0.018
+UK commercial,llen,Stable vessel characteristics,0.604,recording depends on severity,0.601,recording depends on severity,0.438
+UK commercial,State_Reporting,Basic occurrence information,0.5,,0.5,,0.0
+UK commercial,Occurrence_Location,Basic occurrence information,0.5,,0.5,,0.0
+UK commercial,month,Basic occurrence information,0.5,,0.5,,0.0
+UK commercial,Latitude,Basic occurrence information,0.5,,0.5,,0.0
+UK commercial,Longitude,Basic occurrence information,0.5,,0.5,,0.0
+UK commercial,Natural_Light,Environmental observations,0.537,,0.542,,0.195
+UK commercial,Sea_State,Environmental observations,0.505,,0.485,,0.406
+UK commercial,Visibility,Environmental observations,0.477,,0.449,,0.435
+UK commercial,Weather,Environmental observations,0.468,,0.443,,0.465
+UK commercial,Wind_Force,Environmental observations,0.498,,0.471,,0.365
+UK commercial,nves,Uncertain timing (voyage or event detail),0.5,,0.5,,0.0

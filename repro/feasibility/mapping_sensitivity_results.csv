@@ -1,0 +1,17 @@
+mapping,version,model,direction,n_train_source,sev_train_source,n_test,sev_test,AUROC_local,local_lo,local_hi,AUROC_transfer,transfer_lo,transfer_hi,AUPRC_transfer,OE_transfer,slope_transfer,diff,diff_lo,diff_hi
+original,"T-S2 (primary) common label, s",LR,Canada -> UK,13543,270,2778,37,0.808,0.733,0.872,0.661,0.553,0.758,0.05,0.78,0.75,0.147,0.078,0.211
+original,"T-S2 (primary) common label, s",LR,UK -> Canada,6877,95,4786,88,0.687,0.626,0.747,0.65,0.592,0.703,0.033,0.41,0.44,0.037,-0.014,0.092
+original,"T-S2 (primary) common label, s",GB,Canada -> UK,13543,270,2778,37,0.769,0.681,0.855,0.707,0.608,0.799,0.046,0.74,0.69,0.061,-0.015,0.134
+original,"T-S2 (primary) common label, s",GB,UK -> Canada,6877,95,4786,88,0.663,0.603,0.718,0.605,0.539,0.671,0.028,0.46,0.29,0.059,-0.009,0.127
+original,T-S2 without ship length (chec,LR,Canada -> UK,13543,270,2778,37,0.769,0.671,0.86,0.744,0.648,0.829,0.046,1.06,1.08,0.025,-0.018,0.064
+original,T-S2 without ship length (chec,LR,UK -> Canada,6877,95,4786,88,0.683,0.627,0.743,0.654,0.598,0.706,0.032,0.44,0.4,0.028,-0.021,0.078
+original,T-S2 without ship length (chec,GB,Canada -> UK,13543,270,2778,37,0.736,0.637,0.836,0.695,0.591,0.788,0.03,0.8,0.56,0.041,-0.023,0.109
+original,T-S2 without ship length (chec,GB,UK -> Canada,6877,95,4786,88,0.655,0.598,0.715,0.638,0.577,0.702,0.033,0.46,0.31,0.017,-0.051,0.088
+revised,"T-S2 (primary) common label, s",LR,Canada -> UK,13543,270,2890,39,0.801,0.722,0.871,0.67,0.574,0.762,0.051,0.78,0.81,0.131,0.056,0.2
+revised,"T-S2 (primary) common label, s",LR,UK -> Canada,7152,98,4786,88,0.687,0.626,0.747,0.648,0.59,0.701,0.031,0.43,0.44,0.039,-0.014,0.095
+revised,"T-S2 (primary) common label, s",GB,Canada -> UK,13543,270,2890,39,0.754,0.648,0.844,0.709,0.617,0.798,0.046,0.75,0.71,0.045,-0.036,0.121
+revised,"T-S2 (primary) common label, s",GB,UK -> Canada,7152,98,4786,88,0.663,0.603,0.718,0.617,0.554,0.684,0.03,0.49,0.32,0.047,-0.021,0.114
+revised,T-S2 without ship length (chec,LR,Canada -> UK,13543,270,2890,39,0.769,0.666,0.857,0.747,0.664,0.83,0.049,1.04,1.1,0.022,-0.021,0.061
+revised,T-S2 without ship length (chec,LR,UK -> Canada,7152,98,4786,88,0.683,0.627,0.743,0.656,0.6,0.708,0.032,0.45,0.41,0.027,-0.022,0.077
+revised,T-S2 without ship length (chec,GB,Canada -> UK,13543,270,2890,39,0.734,0.622,0.827,0.696,0.599,0.781,0.031,0.8,0.57,0.038,-0.028,0.107
+revised,T-S2 without ship length (chec,GB,UK -> Canada,7152,98,4786,88,0.655,0.598,0.715,0.629,0.565,0.693,0.031,0.5,0.3,0.025,-0.042,0.095

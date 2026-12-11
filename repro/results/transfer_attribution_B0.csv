@@ -1,0 +1,7 @@
+variant,GB,GB,LR,LR
+,Canada -> UK,UK -> Canada,Canada -> UK,UK -> Canada
+Canada zero length/tonnage kept as 0,0.677,0.624,0.685,0.595
+GB without l2 regularisation,0.681,0.636,0.645,0.595
+all three as in draft,0.665,0.633,0.686,0.642
+final,0.677,0.625,0.645,0.595
+missing flag counted as foreign,0.684,0.625,0.654,0.643

@@ -1,0 +1,11 @@
+country,measure,AUROC_check,estimate,lo,hi
+Canada,"Brier skill (primary F2 LR, test period)",0.712,0.0225,0.0104,0.0343
+UK,"Brier skill (primary F2 LR, test period)",0.803,0.0305,0.0117,0.0489
+Canada,net benefit at 2% (decision-curve model),,0.00809,0.00434,0.01206
+Canada,net benefit advantage over best default at 2%,,0.00488,0.00276,0.0066
+Canada,net benefit at 5% (decision-curve model),,0.0012,-0.00096,0.00354
+Canada,net benefit advantage over best default at 5%,,0.0012,-0.00096,0.00354
+UK,net benefit at 2% (decision-curve model),,0.00579,0.00277,0.00938
+UK,net benefit advantage over best default at 2%,,0.00579,0.00277,0.00934
+UK,net benefit at 5% (decision-curve model),,0.00208,-0.00012,0.00436
+UK,net benefit advantage over best default at 5%,,0.00208,-0.00012,0.00436

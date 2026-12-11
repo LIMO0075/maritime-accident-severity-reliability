@@ -1,0 +1,25 @@
+dataset,set,model,n_variables,n_test,n_severe,base_rate,AUROC,AUROC_lo,AUROC_hi,AUPRC,AUPRC_lo,AUPRC_hi,Brier,cal_slope,top5th_pred,top5th_obs,top10pct_capture,Brier_constant
+Canada,S1 vessel characteristics,LR,7,4882,113,0.0231,0.706,0.652,0.755,0.078,0.053,0.123,0.0222,1.1,0.047,0.056,0.301,0.0226
+Canada,S1 vessel characteristics,GB,7,4882,113,0.0231,0.684,0.636,0.731,0.099,0.058,0.154,0.0221,0.74,0.054,0.049,0.239,0.0226
+Canada,S2 + basic occurrence information,LR,12,4882,113,0.0231,0.712,0.664,0.756,0.083,0.053,0.14,0.0221,1.03,0.052,0.052,0.301,0.0226
+Canada,S2 + basic occurrence information,GB,12,4882,113,0.0231,0.693,0.646,0.737,0.082,0.046,0.127,0.0222,0.73,0.058,0.048,0.221,0.0226
+Canada,S3 + environmental observations (strict set),LR,18,4882,113,0.0231,0.736,0.689,0.778,0.115,0.071,0.189,0.0218,0.86,0.062,0.056,0.319,0.0226
+Canada,S3 + environmental observations (strict set),GB,18,4882,113,0.0231,0.71,0.66,0.759,0.093,0.058,0.152,0.022,0.74,0.064,0.053,0.319,0.0226
+Canada,S4 + uncertain fields (= full rung 1),LR,21,4882,113,0.0231,0.761,0.711,0.807,0.116,0.077,0.168,0.0222,0.73,0.103,0.069,0.434,0.0226
+Canada,S4 + uncertain fields (= full rung 1),GB,21,4882,113,0.0231,0.755,0.707,0.798,0.084,0.059,0.127,0.0243,0.61,0.131,0.072,0.416,0.0226
+Canada,S3 without any missing-value information,LR,18,4882,113,0.0231,0.71,0.66,0.757,0.103,0.061,0.168,0.022,0.88,0.06,0.054,0.301,0.0226
+Canada,S3 without any missing-value information,GB,18,4882,113,0.0231,0.696,0.649,0.744,0.095,0.055,0.151,0.022,0.7,0.066,0.051,0.31,0.0226
+Canada,S2 without any missing-value information,LR,12,4882,113,0.0231,0.718,0.668,0.764,0.09,0.06,0.148,0.0221,1.13,0.046,0.056,0.354,0.0226
+Canada,S2 without any missing-value information,GB,12,4882,113,0.0231,0.693,0.645,0.742,0.084,0.048,0.134,0.0221,0.71,0.056,0.05,0.283,0.0226
+UK commercial,S1 vessel characteristics,LR,7,3069,44,0.0143,0.788,0.705,0.858,0.085,0.049,0.158,0.0137,1.3,0.038,0.049,0.477,0.0141
+UK commercial,S1 vessel characteristics,GB,7,3069,44,0.0143,0.762,0.688,0.835,0.06,0.032,0.129,0.0139,0.78,0.042,0.046,0.477,0.0141
+UK commercial,S2 + basic occurrence information,LR,12,3069,44,0.0143,0.803,0.734,0.866,0.085,0.046,0.181,0.0137,1.18,0.039,0.047,0.477,0.0141
+UK commercial,S2 + basic occurrence information,GB,12,3069,44,0.0143,0.769,0.688,0.842,0.089,0.04,0.177,0.0138,0.79,0.041,0.047,0.477,0.0141
+UK commercial,S3 + environmental observations (strict set),LR,17,3069,44,0.0143,0.792,0.715,0.866,0.079,0.046,0.147,0.0137,1.1,0.04,0.046,0.477,0.0141
+UK commercial,S3 + environmental observations (strict set),GB,17,3069,44,0.0143,0.761,0.681,0.836,0.099,0.047,0.215,0.0136,0.85,0.04,0.042,0.455,0.0141
+UK commercial,S4 + uncertain fields (= full rung 1),LR,18,3069,44,0.0143,0.817,0.747,0.879,0.102,0.053,0.186,0.0136,1.16,0.04,0.049,0.477,0.0141
+UK commercial,S4 + uncertain fields (= full rung 1),GB,18,3069,44,0.0143,0.806,0.735,0.869,0.116,0.05,0.219,0.0135,0.93,0.041,0.046,0.477,0.0141
+UK commercial,S3 without any missing-value information,LR,17,3069,44,0.0143,0.771,0.678,0.852,0.063,0.038,0.108,0.0138,1.01,0.04,0.046,0.477,0.0141
+UK commercial,S3 without any missing-value information,GB,17,3069,44,0.0143,0.754,0.673,0.832,0.106,0.042,0.206,0.0137,0.79,0.04,0.042,0.386,0.0141
+UK commercial,S2 without any missing-value information,LR,12,3069,44,0.0143,0.784,0.705,0.854,0.069,0.039,0.13,0.0138,1.09,0.04,0.047,0.455,0.0141
+UK commercial,S2 without any missing-value information,GB,12,3069,44,0.0143,0.756,0.673,0.834,0.089,0.04,0.197,0.0138,0.76,0.042,0.047,0.455,0.0141

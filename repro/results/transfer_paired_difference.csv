@@ -1,0 +1,25 @@
+version,model,direction,AUROC_local,AUROC_transferred,difference,diff_lo,diff_hi
+"T-S2 (primary) common label, same vessel grou",LR,Canada -> UK,0.808,0.661,0.147,0.078,0.211
+"T-S2 (primary) common label, same vessel grou",LR,UK -> Canada,0.687,0.65,0.037,-0.014,0.091
+"T-S2 (primary) common label, same vessel grou",GB,Canada -> UK,0.769,0.707,0.061,-0.01,0.134
+"T-S2 (primary) common label, same vessel grou",GB,UK -> Canada,0.663,0.605,0.059,-0.011,0.128
+T-S2 without ship length (check),LR,Canada -> UK,0.769,0.744,0.025,-0.015,0.065
+T-S2 without ship length (check),LR,UK -> Canada,0.683,0.654,0.028,-0.019,0.079
+T-S2 without ship length (check),GB,Canada -> UK,0.736,0.695,0.041,-0.025,0.108
+T-S2 without ship length (check),GB,UK -> Canada,0.655,0.638,0.017,-0.05,0.083
+"B0 own labels, 10 shared variables",LR,Canada -> UK,0.804,0.654,0.15,0.077,0.22
+"B0 own labels, 10 shared variables",LR,UK -> Canada,0.715,0.577,0.138,0.071,0.215
+"B0 own labels, 10 shared variables",GB,Canada -> UK,0.776,0.674,0.102,0.026,0.178
+"B0 own labels, 10 shared variables",GB,UK -> Canada,0.697,0.616,0.081,0.022,0.136
+P1 common label,LR,Canada -> UK,0.805,0.639,0.166,0.092,0.236
+P1 common label,LR,UK -> Canada,0.698,0.56,0.138,0.061,0.214
+P1 common label,GB,Canada -> UK,0.775,0.716,0.059,-0.015,0.129
+P1 common label,GB,UK -> Canada,0.683,0.619,0.065,0.003,0.126
+P2 common label + same vessel groups,LR,Canada -> UK,0.817,0.637,0.181,0.107,0.251
+P2 common label + same vessel groups,LR,UK -> Canada,0.681,0.671,0.01,-0.041,0.061
+P2 common label + same vessel groups,GB,Canada -> UK,0.788,0.73,0.058,-0.003,0.115
+P2 common label + same vessel groups,GB,UK -> Canada,0.679,0.628,0.051,-0.012,0.117
+"P3 (sensitivity) P2 + wind, visibility, weath",LR,Canada -> UK,0.811,0.613,0.198,0.119,0.267
+"P3 (sensitivity) P2 + wind, visibility, weath",LR,UK -> Canada,0.699,0.665,0.034,-0.02,0.088
+"P3 (sensitivity) P2 + wind, visibility, weath",GB,Canada -> UK,0.796,0.715,0.081,0.017,0.147
+"P3 (sensitivity) P2 + wind, visibility, weath",GB,UK -> Canada,0.69,0.64,0.051,-0.018,0.12

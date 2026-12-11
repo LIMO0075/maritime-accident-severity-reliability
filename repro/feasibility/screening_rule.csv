@@ -1,0 +1,7 @@
+country,subset,period,n,severe_common,severe_own,rate_common,passes_30_common,passes_30_own
+Canada,A cargo + passenger (harmonised groups),test,1948,19,19,0.0098,False,False
+UK,A cargo + passenger (harmonised groups),test,1772,12,12,0.0068,False,False
+Canada,"B merchant >=100 GT: Canada cargo/tanker/passenger/ferry types with GT>=100; UK category ""Merchant Vessel >= 100gt"" and cargo/passenger type with recorded GT>=100",test,1723,12,12,0.007,False,False
+UK,"B merchant >=100 GT: Canada cargo/tanker/passenger/ferry types with GT>=100; UK category ""Merchant Vessel >= 100gt"" and cargo/passenger type with recorded GT>=100",test,1711,10,10,0.0058,False,False
+Canada,B2 merchant >=100 GT incl. service ships and tugs (broad),test,2048,16,17,0.0078,False,False
+UK,B2 merchant >=100 GT incl. service ships and tugs (broad),test,2017,10,11,0.005,False,False

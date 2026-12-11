@@ -1,0 +1,9 @@
+variant,AUROC,cal_slope,top5th_pred,top5th_obs,top10pct_capture
+all cleaning rules (final),0.761,0.73,0.103,0.069,0.434
+undo: length > 500 m,0.76,0.72,0.104,0.069,0.434
+undo: visibility > 50 nm,0.761,0.73,0.103,0.07,0.434
+undo: wind > 150 kn,0.761,0.73,0.103,0.069,0.434
+undo: air temperature range,0.76,0.72,0.104,0.069,0.434
+undo: crew = 0 as missing,0.761,0.73,0.103,0.069,0.434
+undo: midnight as missing,0.76,0.72,0.104,0.069,0.434
+no cleaning (stage 2),0.761,0.73,0.103,0.069,0.434

@@ -1,0 +1,17 @@
+item,value
+occurrences_all,9063.0
+severe_all,312.0
+recreational,1425.0
+severe_recreational,197.0
+commercial,7638.0
+severe_commercial,115.0
+common_label_commercial,114.0
+label_agreement,0.9999
+train_n,4569.0
+train_severe,71.0
+test_n,3069.0
+test_severe,44.0
+zero_length_share_commercial,0.414
+zero_gt_share_commercial,0.019
+missing_flag,3.0
+no_vessel_row,0.0
