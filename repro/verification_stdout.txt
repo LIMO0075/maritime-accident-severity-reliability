@@ -1,0 +1,138 @@
+            section                                            claim     draft  stage2_corrected      final          status
+               Data                              Canada occ_2014plus 13829.000               NaN 13829.0000           match
+               Data                               Canada severe_main   325.000               NaN   325.0000           match
+               Data                                    Canada imo_vs   248.000               NaN   248.0000           match
+               Data                                    Canada test_n  4882.000               NaN  4882.0000           match
+               Data                               Canada test_severe   113.000               NaN   113.0000           match
+               Data                                    UK commercial  7638.000               NaN  7638.0000           match
+               Data                             UK severe_commercial   115.000               NaN   115.0000           match
+               Data                           UK severe_recreational   197.000               NaN   197.0000           match
+               Data                                    UK severe_all   312.000               NaN   312.0000           match
+               Data                                        UK test_n  3069.000               NaN  3069.0000           match
+               Data                                   UK test_severe    44.000               NaN    44.0000           match
+               Data                  UK zero_length_share_commercial     0.410               NaN     0.4140           match
+               Data                      UK zero_gt_share_commercial     0.020               NaN     0.0190           match
+  Table 2 Canada LR                                     rung 1 AUROC     0.770               NaN     0.7120 MATERIAL CHANGE
+  Table 2 Canada LR                                     rung 1 AUPRC     0.120               NaN     0.0830 MATERIAL CHANGE
+  Table 2 Canada LR                                     rung 1 Brier     0.022               NaN     0.0221           match
+  Table 2 Canada LR                                 rung 1 cal_slope     0.740               NaN     1.0300 MATERIAL CHANGE
+  Table 2 Canada LR                                     rung 2 AUROC     0.930               NaN     0.9320           match
+  Table 2 Canada LR                                     rung 2 AUPRC     0.470               NaN     0.5050 MATERIAL CHANGE
+  Table 2 Canada LR                                     rung 2 Brier     0.016               NaN     0.0157           match
+  Table 2 Canada LR                                 rung 2 cal_slope     1.110               NaN     1.2000 MATERIAL CHANGE
+  Table 2 Canada LR                                     rung 4 AUROC     0.950               NaN     0.9480           match
+  Table 2 Canada LR                                     rung 4 AUPRC     0.620               NaN     0.6700 MATERIAL CHANGE
+  Table 2 Canada LR                                     rung 4 Brier     0.013               NaN     0.0124           match
+  Table 2 Canada LR                                 rung 4 cal_slope     1.040               NaN     1.1200 MATERIAL CHANGE
+  Table 2 Canada LR                               rung 1 AUROC lower     0.710               NaN     0.6640 MATERIAL CHANGE
+  Table 2 Canada LR                               rung 1 AUROC upper     0.810               NaN     0.7560 MATERIAL CHANGE
+      Table 2 UK LR                                     rung 1 AUROC     0.810               NaN     0.8030           match
+      Table 2 UK LR                                     rung 1 AUPRC     0.080               NaN     0.0850           match
+      Table 2 UK LR                                     rung 1 Brier     0.014               NaN     0.0137           match
+      Table 2 UK LR                                 rung 1 cal_slope     1.110               NaN     1.1800 MATERIAL CHANGE
+      Table 2 UK LR                                     rung 2 AUROC     0.840               NaN     0.8510           match
+      Table 2 UK LR                                     rung 2 AUPRC     0.140               NaN     0.1360           match
+      Table 2 UK LR                                     rung 2 Brier     0.013               NaN     0.0132           match
+      Table 2 UK LR                                 rung 2 cal_slope     1.070               NaN     1.1100 MATERIAL CHANGE
+      Table 2 UK LR                                     rung 3 AUROC     0.950               NaN     0.9570           match
+      Table 2 UK LR                                     rung 3 AUPRC     0.680               NaN     0.6800           match
+      Table 2 UK LR                                     rung 3 Brier     0.007               NaN     0.0065           match
+      Table 2 UK LR                                 rung 3 cal_slope     1.120               NaN     1.1500    small change
+      Table 2 UK LR                                     rung 4 AUROC     1.000               NaN     0.9960           match
+      Table 2 UK LR                                     rung 4 AUPRC     0.920               NaN     0.9230           match
+      Table 2 UK LR                                     rung 4 Brier     0.003               NaN     0.0032           match
+      Table 2 UK LR                                 rung 4 cal_slope     1.010               NaN     0.9900    small change
+      Table 2 UK LR                               rung 1 AUROC lower     0.720               NaN     0.7340           match
+      Table 2 UK LR                               rung 1 AUROC upper     0.870               NaN     0.8660           match
+           Text 2.2                  UK all vessels facts-only AUROC     0.850               NaN     0.8570           match
+        Text 4.1 GB                                 Canada GB rung 1     0.760               NaN     0.6930 MATERIAL CHANGE
+        Text 4.1 GB                               Canada GB top rung     0.970               NaN     0.9590           match
+        Text 4.1 GB                          UK commercial GB rung 1     0.790               NaN     0.7690    small change
+        Text 4.1 GB                        UK commercial GB top rung     1.000               NaN     0.9990           match
+   Table 2 223-case                                     rung 1 AUROC     0.670               NaN     0.6750           match
+   Table 2 223-case                                  rung 1 accuracy     0.685               NaN     0.6830           match
+   Table 2 223-case                                     rung 2 AUROC     0.700               NaN     0.7080           match
+   Table 2 223-case                                  rung 2 accuracy     0.694               NaN     0.7030           match
+   Table 2 223-case                                     rung 3 AUROC     0.710               NaN     0.7110           match
+   Table 2 223-case                                  rung 3 accuracy     0.693               NaN     0.7010           match
+   Table 2 223-case                                     rung 4 AUROC     0.840               NaN     0.8310           match
+   Table 2 223-case                                  rung 4 accuracy     0.763               NaN     0.7700           match
+Text 4.2 small test                          rung 4 22-case mean acc     0.775               NaN     0.7720           match
+Text 4.2 small test                                rung 4 22-case p5     0.640               NaN     0.6360           match
+Text 4.2 small test                               rung 4 22-case p95     0.870               NaN     0.8640           match
+Text 4.2 small test                          rung 1 22-case mean acc     0.705               NaN     0.7020           match
+Text 4.2 small test                                rung 1 22-case p5     0.590               NaN     0.5890           match
+Text 4.2 small test                               rung 1 22-case p95     0.820               NaN     0.8640 MATERIAL CHANGE
+            Table 3                Canada, facts only leaky_CV_AUROC     1.000               NaN     1.0000           match
+            Table 3         Canada, facts only inside_folds_CV_AUROC     0.810               NaN     0.6690 MATERIAL CHANGE
+            Table 3                 Canada, facts only heldout_AUROC     0.790               NaN     0.6680 MATERIAL CHANGE
+            Table 3         UK commercial, facts only leaky_CV_AUROC     1.000               NaN     1.0000           match
+            Table 3  UK commercial, facts only inside_folds_CV_AUROC     0.750               NaN     0.7320    small change
+            Table 3          UK commercial, facts only heldout_AUROC     0.780               NaN     0.7680           match
+            Table 3        223-case table, facts only leaky_CV_AUROC     0.890               NaN     0.8930           match
+            Table 3 223-case table, facts only inside_folds_CV_AUROC     0.630               NaN     0.6470    small change
+            Table 3         223-case table, facts only heldout_AUROC     0.660               NaN     0.6460           match
+            Table 3        223-case table, all inputs leaky_CV_AUROC     0.950               NaN     0.9480           match
+            Table 3 223-case table, all inputs inside_folds_CV_AUROC     0.830               NaN     0.8270           match
+            Table 3         223-case table, all inputs heldout_AUROC     0.840               NaN     0.8370           match
+           Text 4.3                               Canada top5th_pred     0.105               NaN     0.0520 MATERIAL CHANGE
+           Text 4.3                                Canada top5th_obs     0.070               NaN     0.0520    small change
+           Text 4.3                          Canada top10pct_capture     0.440               NaN     0.3010 MATERIAL CHANGE
+           Text 4.3                        UK commercial top5th_pred     0.040               NaN     0.0390           match
+           Text 4.3                         UK commercial top5th_obs     0.049               NaN     0.0470           match
+           Text 4.3                   UK commercial top10pct_capture     0.480               NaN     0.4770           match
+            Table 5                                 B0 LR Canada->UK     0.680               NaN     0.6450 MATERIAL CHANGE
+            Table 5                                 B0 LR UK->Canada     0.640               NaN     0.5950 MATERIAL CHANGE
+            Table 5                                 P1 LR Canada->UK     0.670               NaN     0.6330 MATERIAL CHANGE
+            Table 5                                 P1 LR UK->Canada     0.640               NaN     0.5880 MATERIAL CHANGE
+            Table 5                                 P1 GB Canada->UK     0.730               NaN     0.7360           match
+            Table 5                                 P1 GB UK->Canada     0.630               NaN     0.6310           match
+            Table 5                                 P2 LR Canada->UK     0.650               NaN     0.6320    small change
+            Table 5                                 P2 LR UK->Canada     0.650               NaN     0.6460           match
+            Table 5                                 P2 GB Canada->UK     0.670               NaN     0.7350 MATERIAL CHANGE
+            Table 5                                 P2 GB UK->Canada     0.620               NaN     0.6180           match
+            Table 5                                 P3 LR Canada->UK     0.640               NaN        NaN MATERIAL CHANGE
+            Table 5                                 P3 LR UK->Canada     0.650               NaN        NaN MATERIAL CHANGE
+            Table 5                                 P3 GB Canada->UK     0.660               NaN        NaN MATERIAL CHANGE
+            Table 5                                 P3 GB UK->Canada     0.630               NaN        NaN MATERIAL CHANGE
+            Table 5                                 B0 GB Canada->UK     0.640               NaN     0.6770 MATERIAL CHANGE
+            Table 5                                 B0 GB UK->Canada     0.630               NaN     0.6250           match
+           Text 4.4                               P3 LR local Canada     0.700               NaN        NaN MATERIAL CHANGE
+           Text 4.4                                   P3 LR local UK     0.810               NaN        NaN MATERIAL CHANGE
+           Text 4.4              B0 LR Canada->UK recalibrated AUROC     0.680               NaN     0.6440 MATERIAL CHANGE
+           Text 4.4       B0 LR Canada->UK Brier after recalibration     0.015               NaN     0.0150           match
+Text 4.4 adaptation                    P3 LR Canada -> UK source+20%     0.750               NaN        NaN MATERIAL CHANGE
+Text 4.4 adaptation                      P3 LR Canada -> UK 20% only     0.740               NaN        NaN MATERIAL CHANGE
+Text 4.4 adaptation                    P3 LR UK -> Canada source+20%     0.690               NaN        NaN MATERIAL CHANGE
+Text 4.4 adaptation                      P3 LR UK -> Canada 20% only     0.690               NaN        NaN MATERIAL CHANGE
+Text 4.4 adaptation                    P3 GB Canada -> UK source+20%     0.760               NaN        NaN MATERIAL CHANGE
+Text 4.4 adaptation                      P3 GB Canada -> UK 20% only     0.670               NaN        NaN MATERIAL CHANGE
+            Table 4             Main: train 2014-2021, test 20 AUROC     0.770               NaN     0.7120 MATERIAL CHANGE
+            Table 4             Main: train 2014-2021, test 20 slope     0.740               NaN     1.0300 MATERIAL CHANGE
+            Table 4             Same windows, label without IM AUROC     0.760               NaN     0.6960 MATERIAL CHANGE
+            Table 4             Same windows, label without IM slope     0.710               NaN     0.9000 MATERIAL CHANGE
+            Table 4             Train 1995-2013, test 2014+, l AUROC     0.760               NaN     0.6630 MATERIAL CHANGE
+            Table 4             Train 1995-2013, test 2014+, l slope     1.000               NaN     0.6800 MATERIAL CHANGE
+            Table 4             Train 1995-2021, test 2022+, l AUROC     0.770               NaN     0.7000 MATERIAL CHANGE
+            Table 4             Train 1995-2021, test 2022+, l slope     0.850               NaN     0.8800 MATERIAL CHANGE
+           Text 4.5                           hidden-leak flag AUROC     0.490               NaN     0.4850           match
+ Text 4.6 conformal                                Canada share_both     0.590               NaN     0.5710    small change
+ Text 4.6 conformal                     Canada share_not-severe_only     0.250               NaN     0.3400 MATERIAL CHANGE
+ Text 4.6 conformal                         Canada share_severe_only     0.160               NaN     0.0880 MATERIAL CHANGE
+ Text 4.6 conformal                    Canada severe_get_severe_only     0.550               NaN     0.2390 MATERIAL CHANGE
+ Text 4.6 conformal                           Canada coverage_severe     0.930               NaN     0.8760 MATERIAL CHANGE
+ Text 4.6 conformal                       Canada coverage_not_severe     0.850               NaN     0.9150 MATERIAL CHANGE
+ Text 4.6 conformal                                    UK share_both     0.770               NaN     0.8310 MATERIAL CHANGE
+ Text 4.6 conformal                         UK share_not-severe_only     0.130               NaN     0.0730 MATERIAL CHANGE
+ Text 4.6 conformal                             UK share_severe_only     0.100               NaN     0.0960           match
+ Text 4.6 conformal                        UK severe_get_severe_only     0.480               NaN     0.4770           match
+ Text 4.6 conformal                               UK coverage_severe     0.960               NaN     1.0000 MATERIAL CHANGE
+ Text 4.6 conformal                           UK coverage_not_severe     0.910               NaN     0.9090           match
+       Text 4.6 DCA                            Canada NB model at 5%     0.005               NaN     0.0012           match
+       Text 4.6 DCA                        Canada NB treat-all at 5%    -0.027               NaN    -0.0283           match
+       Text 4.6 DCA                                UK NB model at 5%     0.003               NaN     0.0021           match
+       Text 4.6 DCA                            UK NB treat-all at 5%    -0.037               NaN    -0.0375           match
+status
+match              73
+MATERIAL CHANGE    52
+small change        8

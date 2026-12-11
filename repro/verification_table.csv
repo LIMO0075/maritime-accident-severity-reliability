@@ -1,0 +1,134 @@
+section,claim,draft,stage2_corrected,final,status
+Data,Canada occ_2014plus,13829.0,,13829.0,match
+Data,Canada severe_main,325.0,,325.0,match
+Data,Canada imo_vs,248.0,,248.0,match
+Data,Canada test_n,4882.0,,4882.0,match
+Data,Canada test_severe,113.0,,113.0,match
+Data,UK commercial,7638.0,,7638.0,match
+Data,UK severe_commercial,115.0,,115.0,match
+Data,UK severe_recreational,197.0,,197.0,match
+Data,UK severe_all,312.0,,312.0,match
+Data,UK test_n,3069.0,,3069.0,match
+Data,UK test_severe,44.0,,44.0,match
+Data,UK zero_length_share_commercial,0.41,,0.414,match
+Data,UK zero_gt_share_commercial,0.02,,0.019,match
+Table 2 Canada LR,rung 1 AUROC,0.77,,0.712,MATERIAL CHANGE
+Table 2 Canada LR,rung 1 AUPRC,0.12,,0.083,MATERIAL CHANGE
+Table 2 Canada LR,rung 1 Brier,0.022,,0.0221,match
+Table 2 Canada LR,rung 1 cal_slope,0.74,,1.03,MATERIAL CHANGE
+Table 2 Canada LR,rung 2 AUROC,0.93,,0.932,match
+Table 2 Canada LR,rung 2 AUPRC,0.47,,0.505,MATERIAL CHANGE
+Table 2 Canada LR,rung 2 Brier,0.016,,0.0157,match
+Table 2 Canada LR,rung 2 cal_slope,1.11,,1.2,MATERIAL CHANGE
+Table 2 Canada LR,rung 4 AUROC,0.95,,0.948,match
+Table 2 Canada LR,rung 4 AUPRC,0.62,,0.67,MATERIAL CHANGE
+Table 2 Canada LR,rung 4 Brier,0.013,,0.0124,match
+Table 2 Canada LR,rung 4 cal_slope,1.04,,1.12,MATERIAL CHANGE
+Table 2 Canada LR,rung 1 AUROC lower,0.71,,0.664,MATERIAL CHANGE
+Table 2 Canada LR,rung 1 AUROC upper,0.81,,0.756,MATERIAL CHANGE
+Table 2 UK LR,rung 1 AUROC,0.81,,0.803,match
+Table 2 UK LR,rung 1 AUPRC,0.08,,0.085,match
+Table 2 UK LR,rung 1 Brier,0.014,,0.0137,match
+Table 2 UK LR,rung 1 cal_slope,1.11,,1.18,MATERIAL CHANGE
+Table 2 UK LR,rung 2 AUROC,0.84,,0.851,match
+Table 2 UK LR,rung 2 AUPRC,0.14,,0.136,match
+Table 2 UK LR,rung 2 Brier,0.013,,0.0132,match
+Table 2 UK LR,rung 2 cal_slope,1.07,,1.11,MATERIAL CHANGE
+Table 2 UK LR,rung 3 AUROC,0.95,,0.957,match
+Table 2 UK LR,rung 3 AUPRC,0.68,,0.68,match
+Table 2 UK LR,rung 3 Brier,0.007,,0.0065,match
+Table 2 UK LR,rung 3 cal_slope,1.12,,1.15,small change
+Table 2 UK LR,rung 4 AUROC,1.0,,0.996,match
+Table 2 UK LR,rung 4 AUPRC,0.92,,0.923,match
+Table 2 UK LR,rung 4 Brier,0.003,,0.0032,match
+Table 2 UK LR,rung 4 cal_slope,1.01,,0.99,small change
+Table 2 UK LR,rung 1 AUROC lower,0.72,,0.734,match
+Table 2 UK LR,rung 1 AUROC upper,0.87,,0.866,match
+Text 2.2,UK all vessels facts-only AUROC,0.85,,0.857,match
+Text 4.1 GB,Canada GB rung 1,0.76,,0.693,MATERIAL CHANGE
+Text 4.1 GB,Canada GB top rung,0.97,,0.959,match
+Text 4.1 GB,UK commercial GB rung 1,0.79,,0.769,small change
+Text 4.1 GB,UK commercial GB top rung,1.0,,0.999,match
+Table 2 223-case,rung 1 AUROC,0.67,,0.675,match
+Table 2 223-case,rung 1 accuracy,0.685,,0.683,match
+Table 2 223-case,rung 2 AUROC,0.7,,0.708,match
+Table 2 223-case,rung 2 accuracy,0.694,,0.703,match
+Table 2 223-case,rung 3 AUROC,0.71,,0.711,match
+Table 2 223-case,rung 3 accuracy,0.693,,0.701,match
+Table 2 223-case,rung 4 AUROC,0.84,,0.831,match
+Table 2 223-case,rung 4 accuracy,0.763,,0.77,match
+Text 4.2 small test,rung 4 22-case mean acc,0.775,,0.772,match
+Text 4.2 small test,rung 4 22-case p5,0.64,,0.636,match
+Text 4.2 small test,rung 4 22-case p95,0.87,,0.864,match
+Text 4.2 small test,rung 1 22-case mean acc,0.705,,0.702,match
+Text 4.2 small test,rung 1 22-case p5,0.59,,0.589,match
+Text 4.2 small test,rung 1 22-case p95,0.82,,0.864,MATERIAL CHANGE
+Table 3,"Canada, facts only leaky_CV_AUROC",1.0,,1.0,match
+Table 3,"Canada, facts only inside_folds_CV_AUROC",0.81,,0.669,MATERIAL CHANGE
+Table 3,"Canada, facts only heldout_AUROC",0.79,,0.668,MATERIAL CHANGE
+Table 3,"UK commercial, facts only leaky_CV_AUROC",1.0,,1.0,match
+Table 3,"UK commercial, facts only inside_folds_CV_AUROC",0.75,,0.732,small change
+Table 3,"UK commercial, facts only heldout_AUROC",0.78,,0.768,match
+Table 3,"223-case table, facts only leaky_CV_AUROC",0.89,,0.893,match
+Table 3,"223-case table, facts only inside_folds_CV_AUROC",0.63,,0.647,small change
+Table 3,"223-case table, facts only heldout_AUROC",0.66,,0.646,match
+Table 3,"223-case table, all inputs leaky_CV_AUROC",0.95,,0.948,match
+Table 3,"223-case table, all inputs inside_folds_CV_AUROC",0.83,,0.827,match
+Table 3,"223-case table, all inputs heldout_AUROC",0.84,,0.837,match
+Text 4.3,Canada top5th_pred,0.105,,0.052,MATERIAL CHANGE
+Text 4.3,Canada top5th_obs,0.07,,0.052,small change
+Text 4.3,Canada top10pct_capture,0.44,,0.301,MATERIAL CHANGE
+Text 4.3,UK commercial top5th_pred,0.04,,0.039,match
+Text 4.3,UK commercial top5th_obs,0.049,,0.047,match
+Text 4.3,UK commercial top10pct_capture,0.48,,0.477,match
+Table 5,B0 LR Canada->UK,0.68,,0.645,MATERIAL CHANGE
+Table 5,B0 LR UK->Canada,0.64,,0.595,MATERIAL CHANGE
+Table 5,P1 LR Canada->UK,0.67,,0.633,MATERIAL CHANGE
+Table 5,P1 LR UK->Canada,0.64,,0.588,MATERIAL CHANGE
+Table 5,P1 GB Canada->UK,0.73,,0.736,match
+Table 5,P1 GB UK->Canada,0.63,,0.631,match
+Table 5,P2 LR Canada->UK,0.65,,0.632,small change
+Table 5,P2 LR UK->Canada,0.65,,0.646,match
+Table 5,P2 GB Canada->UK,0.67,,0.735,MATERIAL CHANGE
+Table 5,P2 GB UK->Canada,0.62,,0.618,match
+Table 5,P3 LR Canada->UK,0.64,,,MATERIAL CHANGE
+Table 5,P3 LR UK->Canada,0.65,,,MATERIAL CHANGE
+Table 5,P3 GB Canada->UK,0.66,,,MATERIAL CHANGE
+Table 5,P3 GB UK->Canada,0.63,,,MATERIAL CHANGE
+Table 5,B0 GB Canada->UK,0.64,,0.677,MATERIAL CHANGE
+Table 5,B0 GB UK->Canada,0.63,,0.625,match
+Text 4.4,P3 LR local Canada,0.7,,,MATERIAL CHANGE
+Text 4.4,P3 LR local UK,0.81,,,MATERIAL CHANGE
+Text 4.4,B0 LR Canada->UK recalibrated AUROC,0.68,,0.644,MATERIAL CHANGE
+Text 4.4,B0 LR Canada->UK Brier after recalibration,0.015,,0.015,match
+Text 4.4 adaptation,P3 LR Canada -> UK source+20%,0.75,,,MATERIAL CHANGE
+Text 4.4 adaptation,P3 LR Canada -> UK 20% only,0.74,,,MATERIAL CHANGE
+Text 4.4 adaptation,P3 LR UK -> Canada source+20%,0.69,,,MATERIAL CHANGE
+Text 4.4 adaptation,P3 LR UK -> Canada 20% only,0.69,,,MATERIAL CHANGE
+Text 4.4 adaptation,P3 GB Canada -> UK source+20%,0.76,,,MATERIAL CHANGE
+Text 4.4 adaptation,P3 GB Canada -> UK 20% only,0.67,,,MATERIAL CHANGE
+Table 4,"Main: train 2014-2021, test 20 AUROC",0.77,,0.712,MATERIAL CHANGE
+Table 4,"Main: train 2014-2021, test 20 slope",0.74,,1.03,MATERIAL CHANGE
+Table 4,"Same windows, label without IM AUROC",0.76,,0.696,MATERIAL CHANGE
+Table 4,"Same windows, label without IM slope",0.71,,0.9,MATERIAL CHANGE
+Table 4,"Train 1995-2013, test 2014+, l AUROC",0.76,,0.663,MATERIAL CHANGE
+Table 4,"Train 1995-2013, test 2014+, l slope",1.0,,0.68,MATERIAL CHANGE
+Table 4,"Train 1995-2021, test 2022+, l AUROC",0.77,,0.7,MATERIAL CHANGE
+Table 4,"Train 1995-2021, test 2022+, l slope",0.85,,0.88,MATERIAL CHANGE
+Text 4.5,hidden-leak flag AUROC,0.49,,0.485,match
+Text 4.6 conformal,Canada share_both,0.59,,0.571,small change
+Text 4.6 conformal,Canada share_not-severe_only,0.25,,0.34,MATERIAL CHANGE
+Text 4.6 conformal,Canada share_severe_only,0.16,,0.088,MATERIAL CHANGE
+Text 4.6 conformal,Canada severe_get_severe_only,0.55,,0.239,MATERIAL CHANGE
+Text 4.6 conformal,Canada coverage_severe,0.93,,0.876,MATERIAL CHANGE
+Text 4.6 conformal,Canada coverage_not_severe,0.85,,0.915,MATERIAL CHANGE
+Text 4.6 conformal,UK share_both,0.77,,0.831,MATERIAL CHANGE
+Text 4.6 conformal,UK share_not-severe_only,0.13,,0.073,MATERIAL CHANGE
+Text 4.6 conformal,UK share_severe_only,0.1,,0.096,match
+Text 4.6 conformal,UK severe_get_severe_only,0.48,,0.477,match
+Text 4.6 conformal,UK coverage_severe,0.96,,1.0,MATERIAL CHANGE
+Text 4.6 conformal,UK coverage_not_severe,0.91,,0.909,match
+Text 4.6 DCA,Canada NB model at 5%,0.005,,0.0012,match
+Text 4.6 DCA,Canada NB treat-all at 5%,-0.027,,-0.0283,match
+Text 4.6 DCA,UK NB model at 5%,0.003,,0.0021,match
+Text 4.6 DCA,UK NB treat-all at 5%,-0.037,,-0.0375,match
